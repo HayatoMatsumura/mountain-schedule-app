@@ -1,0 +1,14 @@
+{
+  "name": "山の段取り｜登山の予約と期日",
+  "short_name": "山の段取り",
+  "description": "山小屋とJRの予約受付開始・支払期限などを逆算して知らせる登山者向けアプリ",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3ef",
+  "theme_color": "#1d4d3b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
