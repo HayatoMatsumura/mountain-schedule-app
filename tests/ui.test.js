@@ -73,4 +73,10 @@ check('「次に来る期日」は翌日以降だけを出す', () => {
 check('カレンダーに「今日に戻る」がある', () => {
   assert.ok(read('app.js').includes('今日に戻る'));
 });
+check('iPhone幅で崩れないCSS（カレンダー列・非表示トースト）', () => {
+  const css = read('styles.css');
+  assert.ok(css.includes('grid-template-columns:repeat(7,minmax(0,1fr))'), 'カレンダー列は内容で広がらない');
+  assert.ok(/\.cal \.day\{[^}]*min-width:0/.test(css));
+  assert.ok(css.includes('[hidden]{display:none!important}'), 'hidden属性がdisplay指定に負けない');
+});
 console.log('\n' + passed + '件成功' + (process.exitCode ? '（失敗あり）' : ''));
