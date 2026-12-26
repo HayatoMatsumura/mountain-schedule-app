@@ -1,6 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="110" fill="#1d4d3b"/>
-  <path d="M70 400 L205 170 L285 300 L340 215 L450 400 Z" fill="#eef3ef"/>
-  <path d="M205 170 L245 238 L205 262 L168 232 Z" fill="#ffffff"/>
-  <circle cx="390" cy="118" r="42" fill="#f4c95d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="山の段取り">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fb6c9"/>
+      <stop offset="1" stop-color="#dcefe8"/>
+    </linearGradient>
+    <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c6e7f"/>
+      <stop offset="1" stop-color="#173f4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <circle cx="376" cy="118" r="52" fill="#f6c453"/>
+  <path d="M-20 512 L170 190 L268 340 L348 214 L532 512 Z" fill="url(#mtn)"/>
+  <path d="M170 190 L214 264 L186 250 L160 272 L128 252 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M348 214 L382 268 L358 256 L338 274 L316 258 Z" fill="#ffffff" opacity="0.9"/>
+  <rect x="96" y="404" width="320" height="26" rx="13" fill="#ffffff" opacity="0.85"/>
+  <circle cx="140" cy="417" r="9" fill="#c2410c"/>
+  <circle cx="256" cy="417" r="9" fill="#1d4e5f"/>
+  <circle cx="372" cy="417" r="9" fill="#2e7d4f"/>
 </svg>
