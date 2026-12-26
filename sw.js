@@ -5,7 +5,7 @@
    - キャッシュ名にバージョンを含み、古いキャッシュは activate で消す。 */
 'use strict';
 
-var CACHE_NAME = 'yama-dandori-v2-1';
+var CACHE_NAME = 'yama-dandori-v2-2';
 var ASSETS = [
   './',
   './index.html',

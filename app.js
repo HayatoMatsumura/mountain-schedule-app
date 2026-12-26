@@ -111,7 +111,8 @@
   }
   function loadState() {
     try {
-      var raw = localStorage.getItem(STORAGE_KEY);
+      /* 前の版（v1）のデータが残っていれば引き継ぐ */
+      var raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('yama-dandori-v1');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && Array.isArray(parsed.huts) && Array.isArray(parsed.trips)) {
